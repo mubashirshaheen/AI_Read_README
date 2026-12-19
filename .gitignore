@@ -287,7 +287,6 @@ celerybeat.pid
 *.sage.py
 
 # Environments
-.env
 .venv
 env/
 venv/
@@ -407,3 +406,5 @@ fabric.properties
 
 Pipfile.lock
 
+config.bat
+node_modules
